@@ -2,6 +2,11 @@ name = "newsnow"
 pages_build_output_dir = "dist/output/public"
 compatibility_date = "2024-10-03"
 
+[vars]
+INIT_TABLE = "true"
+ENABLE_CACHE = "true"
+G_CLIENT_ID = "Ov23liF0eGlMA9JG2ry4"
+
 [[d1_databases]]
 binding = "NEWSNOW_DB"
 database_name = "newsnow_db"
